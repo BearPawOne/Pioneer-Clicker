@@ -6,7 +6,7 @@ import pygame
 
 # === SETUP ===
 # Make Python look for files (images, sounds, music) in the SAME folder as this .py file.
-# Without this line, you can get "FileNotFoundError: No file 'cookie.png' found"
+# Without this line, you can get "FileNotFoundError: No file 'pete.png' found"
 # when VS Code runs your game from a different folder.
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
@@ -17,13 +17,13 @@ font = pygame.font.Font(None, 48)                  # Default font, size 48, used
 clock = pygame.time.Clock()                        # Controls how fast the game loop runs
 
 # Load the two images the game needs.
-click_img = pygame.image.load("cookie.png")
+click_img = pygame.image.load("pete.png")
 logo_img = pygame.image.load("Store.png")
 
 # A "rect" is a rectangle that holds the position and size of an image.
 # We use rects to know where to draw images and to detect mouse clicks.
-click_rect = click_img.get_rect(topleft=(150, 30))   # Pete sits near the top of the window
-logo_rect = logo_img.get_rect(topleft=(180, 540))    # Logo sits below the text
+click_rect = click_img.get_rect(topleft=(0, 10))   # Pete sits near the top of the window
+logo_rect = logo_img.get_rect(topleft=(60, 540))    # Logo sits below the text
 
 # === GAME VARIABLES ===
 score = 0     # How many points the player has earned
